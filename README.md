@@ -9,7 +9,7 @@
   </a>
 
   <p>
-    <b>Full-Stack Web Developer</b> passionate about building scalable, high-performance web applications, monorepos, and AI-driven solutions.<br />
+    <b>Software Engineer (Fullstack) at SawitPRO.</b> passionate about building scalable, high-performance web applications, monorepos, and AI-driven solutions.<br />
     Computer Science graduate at <b>Riau University</b> | Continuous Learner & Open Source Enthusiast.
   </p>
 
@@ -171,7 +171,7 @@
 
 | Program / Institution         | Role / Focus                 |   Year    | Highlight                                                                                         |
 | :---------------------------- | :--------------------------- | :-------: | :------------------------------------------------------------------------------------------------ |
-| **SawitPRO**                  | Fullstack Engineer Intern    |   2026    | Developed SawitPRO admin web using Go & React, Nx Monorepo architecture, Git team collaboration   |
+| **SawitPRO**                  | Software Engineer (Fullstack)|   2026    | Developed SawitPRO Backend and WebApp on KebunPRO & Admin Web using Go/Echo & React, Nx Monorepo architecture, Git team collaboration   |
 | **DBS Foundation x Dicoding** | Full-Stack Web Developer     |   2026    | Deep dive into modern web architecture, scalable REST APIs, & Software Engineering Best Practices |
 | **DBS Foundation x Dicoding** | Front-End & Back-End Program |   2025    | End-to-end web application development certification                                              |
 | **IDCamp x Dicoding**         | Data Scientist Program       |   2025    | Data processing, foundational Machine Learning, & data visualization                              |
